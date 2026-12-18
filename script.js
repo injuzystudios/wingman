@@ -1,15 +1,38 @@
-// ---- Edit these two lines if the repo or file name changes ----
+// ---- Edit this line if the repo moves. File names must match the release assets. ----
 const REPO = "injuzystudios/wingman";
-const FILE = "Wingman.exe";
-// ---------------------------------------------------------------
+// ---------------------------------------------------------------------------------------
 
 const releases = `https://github.com/${REPO}/releases`;
-const latest = `${releases}/latest/download/${FILE}`;
-document.querySelectorAll("[data-download]").forEach(a => {
-  // Header and hero buttons scroll to the download section; the main one downloads.
-  if (a.closest("#get")) a.href = latest;
-});
+const fileUrl = name => `${releases}/latest/download/${name}`;
+document.querySelectorAll("[data-file]").forEach(a => (a.href = fileUrl(a.dataset.file)));
 document.querySelectorAll("[data-releases]").forEach(a => (a.href = releases));
+
+// Detect the visitor's system: label the hero button and highlight their card.
+(async () => {
+  const ua = navigator.userAgent;
+  const plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  let os = null, file = null, label = "Download Wingman";
+  if (/iPhone|iPad|iPod|Android/i.test(ua)) {
+    label = "Get it on your computer"; // phones: just scroll to the downloads
+  } else if (/Win/i.test(plat) || /Windows/i.test(ua)) {
+    os = "windows"; file = "Wingman.exe"; label = "Download for Windows";
+  } else if (/Mac/i.test(plat) || /Mac OS X/i.test(ua)) {
+    os = "mac"; file = "Wingman-macOS-Apple-Silicon.zip"; label = "Download for Mac";
+    try { // Chromium browsers can tell Intel Macs apart; Safari can't, so it falls back to the card.
+      const v = await navigator.userAgentData.getHighEntropyValues(["architecture"]);
+      if (v.architecture === "x86") file = "Wingman-macOS-Intel.zip";
+      else if (v.architecture !== "arm") file = null;
+    } catch { file = null; }
+  } else if (/Linux|X11/i.test(plat + ua)) {
+    os = "linux"; label = "Download for Linux";
+    file = /aarch64|arm64|armv8/i.test(plat + ua) ? "Wingman-Linux-arm64.tar.gz" : "Wingman-Linux-x64.tar.gz";
+  }
+  const card = os && document.querySelector(`.os[data-os="${os}"]`);
+  if (card) card.classList.add("mine");
+  document.getElementById("hero-dl-label").textContent = label;
+  // Download directly when we're sure which file fits; otherwise go to the cards.
+  if (file) document.getElementById("hero-dl").href = fileUrl(file);
+})();
 
 // Floating bubbles
 const bubbles = document.getElementById("bubbles");
