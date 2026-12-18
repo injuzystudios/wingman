@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wingman — Save media from anywhere. Send up to 64 GB to anyone.</title>
+  <meta name="description" content="Wingman is a free Windows app that saves videos and sounds from TikTok, Instagram, Pinterest, Facebook, YouTube and Threads in the best available quality as MP4, MKV, MP3 or WAV, and sends up to 64 GB to a friend with a five-minute code.">
+  <meta property="og:title" content="Wingman — Share and download">
+  <meta property="og:description" content="Paste a link, get the best quality video or audio. Send up to 64 GB to anyone with a five-minute code.">
+  <meta property="og:image" content="assets/logo.svg">
+  <meta name="theme-color" content="#1486d6">
+  <link rel="icon" type="image/png" href="assets/icon-64.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sky" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <div class="bubbles" id="bubbles"></div>
+</div>
+
+<header class="nav glass">
+  <a class="brand" href="#top" aria-label="Wingman home">
+    <img src="assets/logo.svg" alt="" width="36" height="36">
+    <span>Wingman</span>
+  </a>
+  <nav class="links">
+    <a href="#download-media">Save media</a>
+    <a href="#share">Send files</a>
+    <a href="#more">More</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="aqua small" data-download href="#get">Download</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="pill glass">Version 5.6 · Free for Windows</span>
+      <h1>Grab it. Send it.<br><span class="shine">Ready for takeoff.</span></h1>
+      <p class="lead">Wingman saves videos and sounds from six of the biggest sites in the highest quality they offer, and sends up to <strong>64&nbsp;GB</strong> to a friend anywhere in the world with a code that lasts five minutes.</p>
+      <div class="cta">
+        <a class="aqua big" data-download href="#get">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Windows
+        </a>
+        <a class="glassbtn" href="#download-media">See how it works</a>
+      </div>
+      <p class="fine">Windows 10 &amp; 11 · No account · No install wizard</p>
+    </div>
+
+    <!-- App mock -->
+    <div class="window glass" aria-label="Preview of the Wingman download screen">
+      <div class="titlebar">
+        <img src="assets/icon-64.png" alt="" width="18" height="18">
+        <span>Wingman &nbsp;•&nbsp; Share and download</span>
+        <i></i><i></i><i class="x"></i>
+      </div>
+      <div class="win-body">
+        <div class="win-tabs">
+          <span class="tab on">↓&nbsp; Download media</span>
+          <span class="tab">Send files</span>
+          <span class="tab">Inbox</span>
+        </div>
+        <label class="win-label" for="demo-link">Media link</label>
+        <div class="win-input">
+          <input id="demo-link" type="text" placeholder="Paste a video, Short, Reel, story or sound link" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="chips" id="chips">
+          <span data-site="tiktok">TikTok</span><span data-site="instagram">Instagram</span><span data-site="pinterest">Pinterest</span><span data-site="facebook">Facebook</span><span data-site="youtube">YouTube</span><span data-site="threads">Threads</span>
+        </div>
+        <div class="win-row">
+          <div>
+            <span class="win-label">Save as</span>
+            <div class="seg" id="formats" role="radiogroup" aria-label="Format">
+              <button role="radio" aria-checked="true" data-kind="video" class="on">MP4</button>
+              <button role="radio" aria-checked="false" data-kind="video">MKV</button>
+              <button role="radio" aria-checked="false" data-kind="audio">MP3</button>
+              <button role="radio" aria-checked="false" data-kind="audio">WAV</button>
+            </div>
+          </div>
+          <div>
+            <span class="win-label">Quality</span>
+            <div class="select">Best available ▾</div>
+          </div>
+        </div>
+        <p class="win-hint" id="format-hint">Video with sound.</p>
+        <div class="win-foot">
+          <span class="status" id="demo-status">Ready for a link</span>
+          <span class="aqua tiny" aria-hidden="true">Download</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORMS -->
+  <section class="platforms" aria-label="Supported sites">
+    <p class="kicker">Paste a link from</p>
+    <ul>
+      <li><span class="orb tiktok">T</span>TikTok</li>
+      <li><span class="orb instagram">I</span>Instagram</li>
+      <li><span class="orb pinterest">P</span>Pinterest</li>
+      <li><span class="orb facebook">F</span>Facebook</li>
+      <li><span class="orb youtube">▶</span>YouTube</li>
+      <li><span class="orb threads">@</span>Threads</li>
+    </ul>
+  </section>
+
+  <!-- DOWNLOAD MEDIA -->
+  <section class="feature" id="download-media">
+    <div class="feature-head">
+      <span class="orb-icon blue"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div>
+        <p class="kicker">Save media</p>
+        <h2>One link in. The best copy out.</h2>
+      </div>
+    </div>
+    <div class="cards three">
+      <article class="card glass">
+        <span class="num">1</span>
+        <h3>Paste a link</h3>
+        <p>A video, Short, Reel, story, post or sound. No room or account needed: it works straight from the home screen.</p>
+      </article>
+      <article class="card glass">
+        <span class="num">2</span>
+        <h3>Pick video or audio</h3>
+        <p><b>MP4</b> or <b>MKV</b> keep the picture and the original sound. <b>MP3</b> or <b>WAV</b> save just the audio. WAV is uncompressed 16‑bit for when every detail counts.</p>
+      </article>
+      <article class="card glass">
+        <span class="num">3</span>
+        <h3>Get the best quality</h3>
+        <p><b>Best available</b> fetches the highest resolution the site offers, or choose a resolution yourself. Files land in the folder you pick.</p>
+      </article>
+    </div>
+    <div class="note glass">
+      <span class="orb-icon green small"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
+      <p><b>Stories and login-only posts?</b> Use <b>Open page</b>: Wingman opens the post in a private in‑app window, you press play, then click <b>Use playing media</b>.</p>
+    </div>
+  </section>
+
+  <!-- SHARE -->
+  <section class="feature" id="share">
+    <div class="feature-head">
+      <span class="orb-icon blue"><svg viewBox="0 0 24 24"><path d="M3 11.5L21 3l-6.5 18-3.2-7.3z" fill="#fff"/></svg></span>
+      <div>
+        <p class="kicker">Send files</p>
+        <h2>Up to 64&nbsp;GB to anyone, anywhere.</h2>
+      </div>
+    </div>
+
+    <div class="share-grid">
+      <div class="code-card glass" aria-label="Example invite code">
+        <p class="win-label">Your one-time code</p>
+        <div class="code" id="code">K7QD-2MXF-9TBA-WP4H-6RNE-3JZC-YV8L</div>
+        <div class="timer">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <circle cx="22" cy="22" r="19" class="track"/>
+            <circle cx="22" cy="22" r="19" class="ring" id="ring"/>
+          </svg>
+          <div>
+            <span class="time" id="time">5:00</span>
+            <span class="sub">Valid for 5 minutes · one friend</span>
+          </div>
+        </div>
+        <button class="glassbtn small" id="newcode" type="button">Make a new code</button>
+      </div>
+
+      <ol class="steps">
+        <li class="glass"><b>Create a room.</b> Wingman shows a code of seven groups of four characters.</li>
+        <li class="glass"><b>Tell it to one friend, privately.</b> They choose <i>Join room</i> before the five-minute timer runs out.</li>
+        <li class="glass"><b>Compare room IDs.</b> Both screens show the same eight-character ID, so you know you found each other.</li>
+        <li class="glass"><b>Send both ways.</b> Drop files or whole folders. Your friend reviews them in their Inbox before anything is saved.</li>
+      </ol>
+    </div>
+
+    <div class="stats">
+      <div class="stat glass"><b>64 GB</b><span>per transfer</span></div>
+      <div class="stat glass"><b>25,000</b><span>files per transfer</span></div>
+      <div class="stat glass"><b>5 min</b><span>to join with a code</span></div>
+      <div class="stat glass"><b>0</b><span>accounts needed</span></div>
+    </div>
+
+    <div class="note glass">
+      <span class="orb-icon green small"><svg viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg></span>
+      <p><b>Encrypted on your PC.</b> File names and contents are encrypted before they leave your computer and travel through the independent ppng.io relay, which only sees addresses, sizes and timing. Nothing is shared until you press send.</p>
+    </div>
+  </section>
+
+  <!-- MORE -->
+  <section class="feature" id="more">
+    <div class="feature-head">
+      <span class="orb-icon green"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" fill="#fff"/></svg></span>
+      <div>
+        <p class="kicker">Little extras</p>
+        <h2>Made to feel nice to use.</h2>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card glass">
+        <h3>Inbox with review</h3>
+        <p>Incoming files wait in your inbox. Tick what to keep, choose where it goes, and discard the rest. Risky file types are flagged before you open them.</p>
+      </article>
+      <article class="card glass">
+        <h3>Saved history</h3>
+        <p>Every download and saved transfer is listed and searchable. Click one to find it in Explorer.</p>
+      </article>
+      <article class="card glass">
+        <h3>Obsidian vaults &amp; skills</h3>
+        <p>Share notes, assets or skill folders straight from an Obsidian vault, with private files skipped automatically.</p>
+      </article>
+      <article class="card glass">
+        <h3>Music and sounds</h3>
+        <p>Calm background music and soft button sounds, with a one-click mute.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- GET -->
+  <section class="get glass" id="get">
+    <img src="assets/logo.svg" alt="" width="96" height="96" class="float">
+    <h2>Get Wingman</h2>
+    <p>One file. Open it and go. Both people need Wingman 5.3 or later to send more than 8&nbsp;GB.</p>
+    <a class="aqua big" data-download href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Download Wingman.exe
+    </a>
+    <p class="fine">Version 5.6 · Windows 10 or 11 (64-bit) · about 110 MB · <a data-releases href="#">all releases</a></p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <h2>Questions</h2>
+    <details class="glass">
+      <summary>Is Wingman free?</summary>
+      <p>Yes. No account and no subscription.</p>
+    </details>
+    <details class="glass">
+      <summary>Windows says “Windows protected your PC”. Is that normal?</summary>
+      <p>Yes, for new apps that aren't code-signed yet. Click <b>More info</b> and then <b>Run anyway</b>. Only do this for a copy you downloaded from this page.</p>
+    </details>
+    <details class="glass">
+      <summary>Which links work?</summary>
+      <p>Links to a single public video, Short, Reel, story, post or sound on TikTok, Instagram, Pinterest, Facebook, YouTube and Threads. For stories or posts that need a login, use <b>Open page</b> and play the media there. What's available always depends on the site.</p>
+    </details>
+    <details class="glass">
+      <summary>What's the difference between MP4, MKV, MP3 and WAV?</summary>
+      <p>MP4 is the most compatible video file. MKV keeps the original audio track untouched. MP3 is small, everyday audio. WAV is uncompressed 16-bit audio: bigger files, no quality loss.</p>
+    </details>
+    <details class="glass">
+      <summary>Is sending files private?</summary>
+      <p>Files are encrypted on your PC before they leave it. They pass through the ppng.io relay, which can see IP addresses, sizes and timing but not names or contents. The code lets in exactly one person, so share it privately and check that your room IDs match.</p>
+    </details>
+    <details class="glass">
+      <summary>What if a transfer gets interrupted?</summary>
+      <p>Start a new room with a fresh code and send again. Files that already arrived stay in the inbox until you save or discard them.</p>
+    </details>
+    <details class="glass">
+      <summary>Do I need the WebView2 runtime?</summary>
+      <p>Only for <b>Open page</b>. It comes with Windows 11 and up-to-date Windows 10. Direct link downloads work without it.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="hill" aria-hidden="true"></div>
+  <div class="foot-inner">
+    <p class="small-print">Only download media you have permission to save, and respect each site's terms and the creators' rights. Wingman isn't affiliated with TikTok, Instagram, Pinterest, Facebook, YouTube or Threads.</p>
+    <p class="small-print">Wingman 5.6 · <a data-releases href="#">Releases</a> · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

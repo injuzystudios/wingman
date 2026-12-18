@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="body" cx="50%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#8fe0ff"/>
+      <stop offset=".55" stop-color="#2fa4ea"/>
+      <stop offset="1" stop-color="#0b5fae"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d6efff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9e2fb"/>
+      <stop offset="1" stop-color="#7cc3ee"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="#0b4f93"/>
+  <circle cx="64" cy="64" r="57" fill="url(#body)"/>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M29 63 L96 33 L72 98 L60 74 Z" fill="url(#plane)"/>
+  <path d="M60 74 L96 33 L66 80 Z" fill="url(#fold)"/>
+  <path d="M60 74 L64 92 L68 81 Z" fill="#a8d9f7"/>
+  <ellipse cx="64" cy="34" rx="44" ry="25" fill="url(#gloss)" opacity=".75"/>
+</svg>
