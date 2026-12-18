@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wingman — Save media from anywhere. Send up to 64 GB to anyone.</title>
-  <meta name="description" content="Wingman is a free Windows app that saves videos and sounds from TikTok, Instagram, Pinterest, Facebook, YouTube and Threads in the best available quality as MP4, MKV, MP3 or WAV, and sends up to 64 GB to a friend with a five-minute code.">
+  <meta name="description" content="Wingman is a free app for Windows, macOS and Linux that saves videos and sounds from TikTok, Instagram, Pinterest, Facebook, YouTube and Threads in the best available quality as MP4, MKV, MP3 or WAV, and sends up to 64 GB to a friend with a five-minute code.">
   <meta property="og:title" content="Wingman — Share and download">
   <meta property="og:description" content="Paste a link, get the best quality video or audio. Send up to 64 GB to anyone with a five-minute code.">
   <meta property="og:image" content="assets/logo.svg">
@@ -39,17 +39,17 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-copy">
-      <span class="pill glass">Version 5.6 · Free for Windows</span>
+      <span class="pill glass">Version 5.6 · Free for Windows, Mac &amp; Linux</span>
       <h1>Grab it. Send it.<br><span class="shine">Ready for takeoff.</span></h1>
       <p class="lead">Wingman saves videos and sounds from six of the biggest sites in the highest quality they offer, and sends up to <strong>64&nbsp;GB</strong> to a friend anywhere in the world with a code that lasts five minutes.</p>
       <div class="cta">
-        <a class="aqua big" data-download href="#get">
+        <a class="aqua big" id="hero-dl" href="#get">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          Download for Windows
+          <span id="hero-dl-label">Download Wingman</span>
         </a>
         <a class="glassbtn" href="#download-media">See how it works</a>
       </div>
-      <p class="fine">Windows 10 &amp; 11 · No account · No install wizard</p>
+      <p class="fine">Windows · macOS · Linux · No account · <a href="#get">Other downloads</a></p>
     </div>
 
     <!-- App mock -->
@@ -222,12 +222,40 @@
   <section class="get glass" id="get">
     <img src="assets/logo.svg" alt="" width="96" height="96" class="float">
     <h2>Get Wingman</h2>
-    <p>One file. Open it and go. Both people need Wingman 5.3 or later to send more than 8&nbsp;GB.</p>
-    <a class="aqua big" data-download href="#">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Download Wingman.exe
-    </a>
-    <p class="fine">Version 5.6 · Windows 10 or 11 (64-bit) · about 110 MB · <a data-releases href="#">all releases</a></p>
+    <p>Free on Windows, Mac and Linux. Every version can send to every other one, so a Mac can share a room with a Windows PC.</p>
+
+    <div class="os-grid">
+      <article class="os glass" data-os="windows">
+        <span class="os-badge">Your system</span>
+        <span class="orb-icon blue"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H3zM9 20h6M12 16v4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 8h18" stroke="#fff" stroke-width="2"/></svg></span>
+        <h3>Windows</h3>
+        <p class="os-req">Windows 10 or 11 · 64-bit</p>
+        <a class="aqua" data-file="Wingman.exe" href="#">Download .exe</a>
+        <span class="os-size">110 MB · just open it</span>
+      </article>
+
+      <article class="os glass" data-os="mac">
+        <span class="os-badge">Your system</span>
+        <span class="orb-icon silver"><svg viewBox="0 0 24 24"><path d="M5 5h14v10H5zM2 18.5h20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+        <h3>macOS</h3>
+        <p class="os-req">Pick the one for your Mac's chip</p>
+        <a class="aqua" data-file="Wingman-macOS-Apple-Silicon.zip" href="#">Apple Silicon (M1 and later)</a>
+        <a class="glassbtn small" data-file="Wingman-macOS-Intel.zip" href="#">Intel Mac</a>
+        <span class="os-size">185–196 MB · unzip, open Wingman.app</span>
+      </article>
+
+      <article class="os glass" data-os="linux">
+        <span class="os-badge">Your system</span>
+        <span class="orb-icon green"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H4zM2 19h20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M7.5 9l2.5 2-2.5 2M12 13h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>Linux</h3>
+        <p class="os-req">Desktop distros with glibc</p>
+        <a class="aqua" data-file="Wingman-Linux-x64.tar.gz" href="#">x64 (most PCs)</a>
+        <a class="glassbtn small" data-file="Wingman-Linux-arm64.tar.gz" href="#">ARM64</a>
+        <span class="os-size">198–202 MB · extract, run ./Wingman</span>
+      </article>
+    </div>
+
+    <p class="fine">Version 5.6 · Sends over 8&nbsp;GB need Wingman 5.3 or later on the Windows side · <a data-releases href="#">all releases</a></p>
   </section>
 
   <!-- FAQ -->
@@ -240,6 +268,14 @@
     <details class="glass">
       <summary>Windows says “Windows protected your PC”. Is that normal?</summary>
       <p>Yes, for new apps that aren't code-signed yet. Click <b>More info</b> and then <b>Run anyway</b>. Only do this for a copy you downloaded from this page.</p>
+    </details>
+    <details class="glass">
+      <summary>My Mac says Wingman can't be opened. What do I do?</summary>
+      <p>The Mac version isn't signed by Apple yet, so macOS asks first. Unzip the download, then right-click <b>Wingman.app</b> and choose <b>Open</b>. If that doesn't show an Open button, go to <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>. You don't need to turn off any security settings. Not sure which Mac you have? Apple menu → <b>About This Mac</b>: “Chip: Apple M…” means Apple Silicon, “Processor: Intel” means Intel.</p>
+    </details>
+    <details class="glass">
+      <summary>How do I run it on Linux?</summary>
+      <p>Extract the whole archive, open a terminal in the <code>Wingman</code> folder and run <code>./Wingman</code> as your normal user (not root). Keep the <code>runtime</code> folder next to it. It needs a desktop distro with glibc and the usual GTK, NSS and audio libraries, which Ubuntu, Fedora, Debian, Mint and similar already have.</p>
     </details>
     <details class="glass">
       <summary>Which links work?</summary>
@@ -258,8 +294,12 @@
       <p>Start a new room with a fresh code and send again. Files that already arrived stay in the inbox until you save or discard them.</p>
     </details>
     <details class="glass">
-      <summary>Do I need the WebView2 runtime?</summary>
-      <p>Only for <b>Open page</b>. It comes with Windows 11 and up-to-date Windows 10. Direct link downloads work without it.</p>
+      <summary>Do I need to install anything else?</summary>
+      <p>No. The media tools and everything else are built in. On Windows, <b>Open page</b> uses the Microsoft Edge WebView2 runtime, which comes with Windows 11 and up-to-date Windows 10. Direct link downloads work without it.</p>
+    </details>
+    <details class="glass">
+      <summary>Can a Mac send to a Windows PC?</summary>
+      <p>Yes. The Windows, Mac and Linux versions use the same encrypted rooms, so any of them can send to any other. For sends over 8&nbsp;GB, the Windows side needs Wingman 5.3 or later.</p>
     </details>
   </section>
 
