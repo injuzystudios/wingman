@@ -12,8 +12,10 @@ document.querySelectorAll("[data-releases]").forEach(a => (a.href = releases));
   const ua = navigator.userAgent;
   const plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
   let os = null, file = null, label = "Download Wingman";
-  if (/iPhone|iPad|iPod|Android/i.test(ua)) {
-    label = "Get it on your computer"; // phones: just scroll to the downloads
+  if (/Android/i.test(ua)) {
+    os = "android"; file = "Wingman-Android.apk"; label = "Download for Android";
+  } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    label = "Get it on your computer"; // no iOS version: just scroll to the downloads
   } else if (/Win/i.test(plat) || /Windows/i.test(ua)) {
     os = "windows"; file = "Wingman.exe"; label = "Download for Windows";
   } else if (/Mac/i.test(plat) || /Mac OS X/i.test(ua)) {

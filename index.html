@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wingman — Save media from anywhere. Send up to 64 GB to anyone.</title>
-  <meta name="description" content="Wingman is a free app for Windows, macOS and Linux that saves videos and sounds from TikTok, Instagram, Pinterest, Facebook, YouTube and Threads in the best available quality as MP4, MKV, MP3 or WAV, and sends up to 64 GB to a friend with a five-minute code.">
+  <meta name="description" content="Wingman is a free app for Windows, macOS, Linux and Android that saves videos and sounds from TikTok, Instagram, Pinterest, Facebook, YouTube and Threads in the best available quality as MP4, MKV, MP3 or WAV, and sends up to 64 GB to a friend with a five-minute code.">
   <meta property="og:title" content="Wingman — Share and download">
   <meta property="og:description" content="Paste a link, get the best quality video or audio. Send up to 64 GB to anyone with a five-minute code.">
   <meta property="og:image" content="assets/logo.svg">
@@ -39,7 +39,7 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-copy">
-      <span class="pill glass">Version 5.6 · Free for Windows, Mac &amp; Linux</span>
+      <span class="pill glass">Version 5.11 · Free for Windows, Mac, Linux &amp; Android</span>
       <h1>Grab it. Send it.<br><span class="shine">Ready for takeoff.</span></h1>
       <p class="lead">Wingman saves videos and sounds from six of the biggest sites in the highest quality they offer, and sends up to <strong>64&nbsp;GB</strong> to a friend anywhere in the world with a code that lasts five minutes.</p>
       <div class="cta">
@@ -49,7 +49,7 @@
         </a>
         <a class="glassbtn" href="#download-media">See how it works</a>
       </div>
-      <p class="fine">Windows · macOS · Linux · No account · <a href="#get">Other downloads</a></p>
+      <p class="fine">Windows · macOS · Linux · Android · No account · <a href="#get">Other downloads</a></p>
     </div>
 
     <!-- App mock -->
@@ -222,7 +222,7 @@
   <section class="get glass" id="get">
     <img src="assets/logo.svg" alt="" width="96" height="96" class="float">
     <h2>Get Wingman</h2>
-    <p>Free on Windows, Mac and Linux. Every version can send to every other one, so a Mac can share a room with a Windows PC.</p>
+    <p>Free on Windows, Mac, Linux and Android. Every version can send to every other one, so a Mac can share a room with a Windows PC.</p>
 
     <div class="os-grid">
       <article class="os glass" data-os="windows">
@@ -253,9 +253,18 @@
         <a class="glassbtn small" data-file="Wingman-Linux-arm64.tar.gz" href="#">ARM64</a>
         <span class="os-size">198–202 MB · extract, run ./Wingman</span>
       </article>
+
+      <article class="os glass" data-os="android">
+        <span class="os-badge">Your system</span>
+        <span class="orb-icon green"><svg viewBox="0 0 24 24"><path d="M7 2.5h10v19H7zM10.5 18.5h3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+        <h3>Android</h3>
+        <p class="os-req">Android 8 or later · preview 0.6</p>
+        <a class="aqua" data-file="Wingman-Android.apk" href="#">Download .apk</a>
+        <span class="os-size">207 MB · open it to install</span>
+      </article>
     </div>
 
-    <p class="fine">Version 5.6 · Sends over 8&nbsp;GB need Wingman 5.3 or later on the Windows side · <a data-releases href="#">all releases</a></p>
+    <p class="fine">Version 5.11 · Sends over 8&nbsp;GB need Wingman 5.3 or later on the Windows side · <a data-releases href="#">all releases</a></p>
   </section>
 
   <!-- FAQ -->
@@ -278,6 +287,10 @@
       <p>Extract the whole archive, open a terminal in the <code>Wingman</code> folder and run <code>./Wingman</code> as your normal user (not root). Keep the <code>runtime</code> folder next to it. It needs a desktop distro with glibc and the usual GTK, NSS and audio libraries, which Ubuntu, Fedora, Debian, Mint and similar already have.</p>
     </details>
     <details class="glass">
+      <summary>How do I install it on Android?</summary>
+      <p>Download the <b>.apk</b> on your phone and open it. Android asks you to allow installs from your browser the first time, because the app isn't on Google Play. It needs Android 8 or later and is an early preview, so expect some rough edges.</p>
+    </details>
+    <details class="glass">
       <summary>Which links work?</summary>
       <p>Links to a single public video, Short, Reel, story, post or sound on TikTok, Instagram, Pinterest, Facebook, YouTube and Threads. For stories or posts that need a login, use <b>Open page</b> and play the media there. What's available always depends on the site.</p>
     </details>
@@ -287,7 +300,7 @@
     </details>
     <details class="glass">
       <summary>Is sending files private?</summary>
-      <p>Files are encrypted on your PC before they leave it. They pass through the ppng.io relay, which can see IP addresses, sizes and timing but not names or contents. The code lets in exactly one person, so share it privately and check that your room IDs match.</p>
+      <p>Files are encrypted on your PC before they leave it. They pass through the ppng.io relay, which can see IP addresses, sizes and timing but not names or contents. The code lets in exactly one person, so share it privately and check that your room IDs match. Two options work differently: <b>Direct transfer</b> (off unless you both tick it) shows your IP address to your friend and contacts a Google server to connect you, and <b>Offline delivery</b> keeps an encrypted copy on tmp0.cc until it expires or you delete it.</p>
     </details>
     <details class="glass">
       <summary>What if a transfer gets interrupted?</summary>
@@ -299,7 +312,7 @@
     </details>
     <details class="glass">
       <summary>Can a Mac send to a Windows PC?</summary>
-      <p>Yes. The Windows, Mac and Linux versions use the same encrypted rooms, so any of them can send to any other. For sends over 8&nbsp;GB, the Windows side needs Wingman 5.3 or later.</p>
+      <p>Yes. The Windows, Mac, Linux and Android versions use the same encrypted rooms, so any of them can send to any other. For sends over 8&nbsp;GB, the Windows side needs Wingman 5.3 or later.</p>
     </details>
   </section>
 
@@ -309,7 +322,7 @@
   <div class="hill" aria-hidden="true"></div>
   <div class="foot-inner">
     <p class="small-print">Only download media you have permission to save, and respect each site's terms and the creators' rights. Wingman isn't affiliated with TikTok, Instagram, Pinterest, Facebook, YouTube or Threads.</p>
-    <p class="small-print">Wingman 5.6 · <a data-releases href="#">Releases</a> · <a href="#top">Back to top ↑</a></p>
+    <p class="small-print">Wingman 5.11 · <a data-releases href="#">Releases</a> · <a href="#top">Back to top ↑</a></p>
     <p class="vibe">this shi was vibecoded lol</p>
   </div>
 </footer>
