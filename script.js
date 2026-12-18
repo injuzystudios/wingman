@@ -49,6 +49,40 @@ if (!reduced) {
   }
 }
 
+// App preview: spins once on the first hover, then tilts in 3D toward the mouse
+const win = document.querySelector(".window");
+if (win && !reduced && matchMedia("(hover: hover)").matches) {
+  let spun = false, frame = 0;
+  win.addEventListener("pointerenter", () => {
+    if (spun) return;
+    spun = true;
+    win.classList.add("spin");
+    win.addEventListener("animationend", () => win.classList.remove("spin"), { once: true });
+  });
+  win.addEventListener("pointermove", e => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const r = win.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;  // -0.5 .. 0.5
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      win.classList.add("tilting");
+      win.style.setProperty("--ry", `${x * 22}deg`);
+      win.style.setProperty("--rx", `${-y * 18}deg`);
+      win.style.setProperty("--s", "1.04");
+      win.style.setProperty("--gx", `${(x + 0.5) * 100}%`);
+      win.style.setProperty("--gy", `${(y + 0.5) * 100}%`);
+      win.style.setProperty("--glare", "1");
+      win.style.setProperty("--sx", `${-x * 40}px`);
+      win.style.setProperty("--sy", `${30 - y * 20}px`);
+    });
+  });
+  win.addEventListener("pointerleave", () => {
+    cancelAnimationFrame(frame);
+    win.classList.remove("tilting");
+    ["--rx", "--ry", "--s", "--gx", "--gy", "--glare", "--sx", "--sy"].forEach(p => win.style.removeProperty(p));
+  });
+}
+
 // Demo: detect the site in a pasted link
 const sites = {
   tiktok: /tiktok\.com/i,

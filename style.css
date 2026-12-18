@@ -159,7 +159,28 @@ section { margin: 0 0 110px; scroll-margin-top: 96px; }
 .fine { font-size: .88rem; color: var(--ink-soft); }
 
 /* ---------- App window mock ---------- */
-.window { border-radius: 14px; overflow: hidden; background: rgba(255,255,255,.55); transform: perspective(1400px) rotateY(-6deg) rotateX(2deg); box-shadow: 0 30px 60px rgba(6, 60, 120, .3), inset 0 1px 0 #fff; }
+.window {
+  --rx: 2deg; --ry: -6deg; --s: 1; --gx: 30%; --gy: 0%; --glare: 0; --sx: 0px; --sy: 30px;
+  border-radius: 14px; overflow: hidden; background: rgba(255,255,255,.55);
+  transform: perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) scale(var(--s));
+  box-shadow: var(--sx) var(--sy) 60px rgba(6, 60, 120, .32), inset 0 1px 0 #fff;
+  transition: transform .7s cubic-bezier(.2,.8,.2,1), box-shadow .7s cubic-bezier(.2,.8,.2,1);
+  will-change: transform;
+  animation: hover-float 6s ease-in-out infinite;
+}
+.window.tilting { transition: transform .12s ease-out, box-shadow .12s ease-out; animation-play-state: paused; }
+.window.spin { animation: spin-in .9s cubic-bezier(.3,1.4,.4,1); }
+.window::after { /* moving glare that follows the mouse */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 5;
+  background: radial-gradient(circle at var(--gx) var(--gy), rgba(255,255,255,.55), rgba(255,255,255,0) 45%);
+  opacity: var(--glare); transition: opacity .4s ease; mix-blend-mode: soft-light;
+}
+@keyframes hover-float { 50% { translate: 0 -8px; } }
+@keyframes spin-in {
+  0% { transform: perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) scale(var(--s)); }
+  45% { transform: perspective(1100px) rotateX(4deg) rotateY(200deg) scale(.92); }
+  100% { transform: perspective(1100px) rotateX(var(--rx)) rotateY(360deg) scale(var(--s)); }
+}
 .window::before { border-radius: 14px 14px 0 0; inset: 1px 1px auto 1px; height: 40px; }
 .titlebar {
   display: flex; align-items: center; gap: .5rem; padding: .55rem .8rem; font-size: .85rem; color: #fff;
@@ -305,11 +326,12 @@ footer { position: relative; z-index: 1; margin-top: 40px; padding-top: 120px; }
 .foot-inner { position: relative; width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 1rem 0 2.2rem; text-align: center; color: #fff; text-shadow: 0 1px 2px rgba(0,60,0,.45); }
 .foot-inner a { color: #fff; }
 .small-print { font-size: .88rem; max-width: 44rem; margin: 0 auto .6rem; }
+.vibe { font-size: .8rem; opacity: .85; margin-top: 1.2rem; letter-spacing: .02em; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; padding-top: 48px; }
-  .window { transform: none; }
+  .window { --rx: 0deg; --ry: 0deg; }
   .cards, .stats { grid-template-columns: repeat(2, 1fr); }
   .cards.three { grid-template-columns: 1fr; }
   .share-grid { grid-template-columns: 1fr; }
