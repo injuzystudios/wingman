@@ -2,11 +2,11 @@
 
 <h1 align="center">Wingman</h1>
 <p align="center"><b>Save media from anywhere. Send up to 64 GB to anyone.</b><br>
-Free for Windows, macOS, Linux and Android · Version 5.12 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
+Free for Windows, macOS, Linux and Android · Version 5.14 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
 
 | | Download | |
 |---|---|---|
-| **Android** preview 0.7 | [Wingman-Android.apk](../../releases/latest/download/Wingman-Android.apk) | Open the APK to install |
+| **Android** preview 0.8 | [Wingman-Android.apk](../../releases/latest/download/Wingman-Android.apk) | Open the APK to install |
 | **Windows** 10/11 | [Wingman.exe](../../releases/latest/download/Wingman.exe) | Just open it |
 | **macOS** Apple Silicon | [Wingman-macOS-Apple-Silicon.zip](../../releases/latest/download/Wingman-macOS-Apple-Silicon.zip) | Unzip, right-click Wingman.app → Open |
 | **macOS** Intel | [Wingman-macOS-Intel.zip](../../releases/latest/download/Wingman-macOS-Intel.zip) | Unzip, right-click Wingman.app → Open |
