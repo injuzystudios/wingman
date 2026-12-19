@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/logo.svg" width="96" alt="Wingman"></p>
 
 <h1 align="center">Wingman</h1>
-<p align="center"><b>Save media from anywhere. Send up to 64 GB to anyone.</b><br>
-Free for Windows, macOS, Linux and Android · Version 5.14 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
+<p align="center"><b>Save media from anywhere. Send up to 128 GB to anyone.</b><br>
+Free for Windows, macOS, Linux and Android · Version 5.15 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
 
 | | Download | |
 |---|---|---|
-| **Android** preview 0.8 | [Wingman-Android.apk](../../releases/latest/download/Wingman-Android.apk) | Open the APK to install |
+| **Android** preview 0.9 | [Wingman-Android.apk](../../releases/latest/download/Wingman-Android.apk) | Open the APK to install |
 | **Windows** 10/11 | [Wingman.exe](../../releases/latest/download/Wingman.exe) | Just open it |
 | **macOS** Apple Silicon | [Wingman-macOS-Apple-Silicon.zip](../../releases/latest/download/Wingman-macOS-Apple-Silicon.zip) | Unzip, right-click Wingman.app → Open |
 | **macOS** Intel | [Wingman-macOS-Intel.zip](../../releases/latest/download/Wingman-macOS-Intel.zip) | Unzip, right-click Wingman.app → Open |
@@ -28,7 +28,7 @@ Spotify track and Apple Music song links search YouTube. Review the channel and 
 ## Send files
 - Create a room and give your friend the **one-time code**. It's valid for **5 minutes** and lets in one person.
 - Compare the eight-character room IDs, then send files and folders **both ways**.
-- Up to **64 GB and 25,000 files per transfer**.
+- Up to **128 GB and 25,000 files per transfer**.
 - File names and contents are **encrypted on your PC** before they go through the ppng.io relay.
 - Received files wait in your **Inbox** for review before anything is saved.
 
