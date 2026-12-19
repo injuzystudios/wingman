@@ -10,7 +10,7 @@
   <meta property="og:image" content="assets/logo.svg">
   <meta name="theme-color" content="#1486d6">
   <link rel="icon" type="image/png" href="assets/icon-64.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5.16d">
 </head>
 <body>
 
@@ -31,8 +31,10 @@
     <a href="#more">More</a>
     <a href="#faq">FAQ</a>
   </nav>
+  <button class="mute" id="mute" type="button" aria-pressed="false" title="Mute background music (clicks stay on)">♫ Mute</button>
   <a class="aqua small" data-download href="#get">Download</a>
 </header>
+<audio id="music" src="assets/ag.mp3" loop preload="none"></audio>
 
 <main id="top">
 
@@ -348,6 +350,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=5.16"></script>
+<script src="script.js?v=5.16d"></script>
 </body>
 </html>

@@ -148,3 +148,27 @@ const tick = () => {
 document.getElementById("newcode").addEventListener("click", newCode);
 setInterval(() => { left--; if (left < 0) return newCode(); tick(); }, 1000);
 newCode();
+
+// Background music (same track as the app). Browsers only allow sound after the first tap or key, so it starts then.
+// The mute button only mutes the music; the click sounds stay on, like in the app.
+;(()=>{
+  const music=document.getElementById('music'),mute=document.getElementById('mute')
+  let muted=localStorage.getItem('wingman-muted')==='1',ctx
+  music.volume=.26
+  const show=()=>{music.muted=muted;mute.textContent=muted?'🔇 Unmute':'♫ Mute';mute.setAttribute('aria-pressed',muted)}
+  const start=()=>{if(!muted)music.play().catch(()=>{})}
+  show()
+  addEventListener('pointerdown',start,{once:true})
+  addEventListener('keydown',start,{once:true})
+  mute.addEventListener('click',()=>{muted=!muted;localStorage.setItem('wingman-muted',muted?'1':'0');show();start()})
+  // The app's click: a short falling tone, made in code so there is no file to load.
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('button,a,summary,input[type=checkbox]'))return
+    try{
+      ctx??=new AudioContext();const a=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime
+      a.frequency.setValueAtTime(e.target.checked?990:765,t);a.frequency.exponentialRampToValueAtTime(620,t+.029)
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.021,t+.002);g.gain.exponentialRampToValueAtTime(.0001,t+.058)
+      a.connect(g).connect(ctx.destination);a.start();a.stop(t+.061)
+    }catch{}
+  })
+})()
