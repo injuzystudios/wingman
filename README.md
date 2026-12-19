@@ -2,10 +2,11 @@
 
 <h1 align="center">Wingman</h1>
 <p align="center"><b>Save media from anywhere. Send up to 64 GB to anyone.</b><br>
-Free for Windows, macOS and Linux · Version 5.6 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
+Free for Windows, macOS, Linux and Android · Version 5.12 · <a href="https://injuzystudios.github.io/wingman/">Website</a></p>
 
 | | Download | |
 |---|---|---|
+| **Android** preview 0.7 | [Wingman-Android.apk](../../releases/latest/download/Wingman-Android.apk) | Open the APK to install |
 | **Windows** 10/11 | [Wingman.exe](../../releases/latest/download/Wingman.exe) | Just open it |
 | **macOS** Apple Silicon | [Wingman-macOS-Apple-Silicon.zip](../../releases/latest/download/Wingman-macOS-Apple-Silicon.zip) | Unzip, right-click Wingman.app → Open |
 | **macOS** Intel | [Wingman-macOS-Intel.zip](../../releases/latest/download/Wingman-macOS-Intel.zip) | Unzip, right-click Wingman.app → Open |
@@ -15,7 +16,9 @@ Free for Windows, macOS and Linux · Version 5.6 · <a href="https://injuzystudi
 ---
 
 ## Save media
-Paste a link to one video, Short, Reel, story, post or sound from **TikTok, Instagram, Pinterest, Facebook, YouTube or Threads**.
+Paste one public link per line or share a link to Wingman on Android. Wingman recognizes 1,891 domains including SoundCloud, Bandcamp, Vimeo and YouTube. Download availability varies by item.
+
+Spotify track and Apple Music song links search YouTube. Review the channel and duration before choosing a version you have permission to save. Protected streaming audio cannot be exported.
 
 - **MP4** or **MKV**: video with sound
 - **MP3** or **WAV**: audio only (WAV is uncompressed 16-bit)
@@ -51,6 +54,6 @@ The landing page in this repo (`index.html`, `style.css`, `script.js`, `assets/`
 **Ship a new version of the app**
 The builds are over GitHub's 100 MB file limit, so they live in **Releases**, not in the repo:
 1. **Releases → Draft a new release**, tag it (for example `v5.7`).
-2. Attach all five files with exactly the names in the table above, and publish.
+2. Attach all six files with exactly the names in the table above, and publish.
 
 The download buttons point to `releases/latest/download/<file name>`, so they always serve the newest release. If you rename the repo, change `REPO` at the top of `script.js`.

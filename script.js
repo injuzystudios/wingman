@@ -87,6 +87,11 @@ if (win && !reduced && matchMedia("(hover: hover)").matches) {
 
 // Demo: detect the site in a pasted link
 const sites = {
+  spotify: /^(?:spotify:track:|(?:https?:\/\/)?(?:open\.spotify\.com|spotify\.link|spotify\.app\.link|spoti\.fi)\/)/i,
+  apple: /^(?:https?:\/\/)?music\.apple\.com\//i,
+  soundcloud: /^(?:https?:\/\/)?(?:[\w-]+\.)*soundcloud\.com\//i,
+  bandcamp: /^(?:https?:\/\/)?(?:[\w-]+\.)*bandcamp\.com\//i,
+  vimeo: /^(?:https?:\/\/)?(?:[\w-]+\.)*vimeo\.com\//i,
   tiktok: /tiktok\.com/i,
   instagram: /instagram\.com|instagr\.am/i,
   pinterest: /pinterest\.|pin\.it/i,
@@ -94,7 +99,7 @@ const sites = {
   youtube: /youtube\.com|youtu\.be|youtube-nocookie\.com/i,
   threads: /threads\.(net|com)/i,
 };
-const names = { tiktok: "TikTok", instagram: "Instagram", pinterest: "Pinterest", facebook: "Facebook", youtube: "YouTube", threads: "Threads" };
+const names = { spotify: "Spotify", apple: "Apple Music", soundcloud: "SoundCloud", bandcamp: "Bandcamp", vimeo: "Vimeo", tiktok: "TikTok", instagram: "Instagram", pinterest: "Pinterest", facebook: "Facebook", youtube: "YouTube", threads: "Threads" };
 const input = document.getElementById("demo-link");
 const status = document.getElementById("demo-status");
 const chips = [...document.querySelectorAll("#chips span")];
@@ -102,7 +107,7 @@ input.addEventListener("input", () => {
   const v = input.value.trim();
   const hit = Object.keys(sites).find(k => sites[k].test(v));
   chips.forEach(c => c.classList.toggle("hit", c.dataset.site === hit));
-  status.textContent = !v ? "Ready for a link" : hit ? `Ready to download from ${names[hit]}` : "Paste a link to one post";
+  status.textContent = !v ? "Ready for a link" : ["spotify","apple"].includes(hit) ? "Choose a YouTube version in Wingman" : hit ? `${names[hit]} link recognized` : "Check this link in Wingman";
 });
 
 // Demo: format toggle
